@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demir Sites · Websites for Local Businesses</title>
+<meta name="description" content="Simple, mobile-friendly websites for Bay Area small businesses. $250 one time, built by Demir, a local student.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f5f0;--ink:#16181d;--mut:#5b5f6a;--p:#1f6f5c;--p2:#e8f2ee;--a:#f2b84b;--line:rgba(0,0,0,.08)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:inherit}
+.disp{font-family:'Fraunces',Georgia,serif;font-weight:700;letter-spacing:-.02em;line-height:1.08}
+.wrap{max-width:1120px;margin:0 auto;padding:0 6vw}
+nav{position:sticky;top:0;z-index:10;background:rgba(247,245,240,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+nav .logo{font-size:1.3rem;text-decoration:none}
+nav .logo span{color:var(--p)}
+nav .links{display:flex;gap:26px;align-items:center;font-size:.95rem}
+nav .links a{text-decoration:none;color:var(--mut)}
+nav .links a.btn{color:#fff}
+.btn{display:inline-block;background:var(--p);color:#fff;text-decoration:none;font-weight:700;padding:13px 24px;border-radius:10px}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.hero{padding:96px 0 72px}
+.hero .tag{display:inline-block;background:var(--p2);color:var(--p);font-weight:700;font-size:.82rem;padding:6px 12px;border-radius:99px;margin-bottom:22px}
+.hero h1{font-size:clamp(2.5rem,6vw,4.6rem);max-width:16ch;margin-bottom:22px}
+.hero h1 em{font-style:normal;color:var(--p)}
+.hero p{font-size:1.2rem;color:var(--mut);max-width:58ch;margin-bottom:32px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:56px}
+.facts div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px}
+.facts b{display:block;font-size:1.5rem;font-family:'Fraunces',serif}
+.facts span{color:var(--mut);font-size:.92rem}
+section{padding:80px 0}
+h2{font-size:clamp(2rem,4vw,2.8rem);margin-bottom:12px}
+.sub{color:var(--mut);max-width:60ch;margin-bottom:40px;font-size:1.05rem}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px}
+.step:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--p);color:#fff;font-weight:700;margin-bottom:16px}
+.step h3{font-size:1.15rem;margin-bottom:6px}
+.step p{color:var(--mut);font-size:.95rem}
+.dark{background:var(--ink);color:#fff}
+.dark .sub{color:#b6bac4}
+.price{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.plan{border-radius:18px;padding:34px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04)}
+.plan.main{background:#fff;color:var(--ink)}
+.plan .amt{font-family:'Fraunces',serif;font-size:3rem;font-weight:700;margin:8px 0 2px}
+.plan .per{color:var(--mut);margin-bottom:20px}
+.dark .plan .per{color:#b6bac4}
+.plan.main .per{color:var(--mut)}
+.plan ul{list-style:none;display:grid;gap:10px}
+.plan li:before{content:"✓";color:var(--a);font-weight:700;margin-right:10px}
+.plan.main li:before{color:var(--p)}
+.plan .lbl{font-weight:700;text-transform:uppercase;font-size:.8rem;letter-spacing:.08em;color:var(--a)}
+.plan.main .lbl{color:var(--p)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.shot{text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:block;transition:transform .15s,box-shadow .15s}
+.shot:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(0,0,0,.08)}
+.frame{height:240px;overflow:hidden;position:relative;background:#eee;border-bottom:1px solid var(--line)}
+.frame iframe{width:390px;height:780px;border:0;transform:scale(.62);transform-origin:0 0;pointer-events:none;position:absolute;left:50%;margin-left:-121px}
+.shot .meta{padding:16px 18px}
+.shot b{display:block}
+.shot span{color:var(--mut);font-size:.9rem}
+.note{color:var(--mut);font-size:.88rem;margin-top:18px}
+.faq{display:grid;gap:12px;max-width:760px}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 22px}
+summary{font-weight:700;cursor:pointer}
+details p{color:var(--mut);margin-top:10px}
+.contact{text-align:center}
+.contact h2{margin-bottom:14px}
+.contact .sub{margin:0 auto 28px}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mut);font-size:.9rem;text-align:center}
+@media(max-width:820px){.facts,.steps,.price,.gallery{grid-template-columns:1fr}nav .links a:not(.btn){display:none}.hero{padding:64px 0 48px}section{padding:60px 0}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="logo disp" href="#">Demir<span>Sites</span></a><div class="links"><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#samples">Samples</a><a href="#faq">FAQ</a><a class="btn" href="mailto:demirkaganilhan@gmail.com?subject=Website%20for%20my%20business">Contact</a></div></div></nav>
+
+<header class="hero"><div class="wrap">
+<span class="tag">Websites for Bay Area small businesses</span>
+<h1 class="disp">Get found online with a website that <em>brings you customers.</em></h1>
+<p>I'm Demir, a local student who builds simple, mobile-friendly websites for small businesses. I build your site first, you look at it, and you only pay if you like it.</p>
+<div class="cta"><a class="btn" href="mailto:demirkaganilhan@gmail.com?subject=Website%20for%20my%20business">Get your website</a><a class="btn ghost" href="#samples">See sample sites</a></div>
+<div class="facts">
+<div><b>$250</b><span>One time. No hidden fees.</span></div>
+<div><b>See it first</b><span>You pay only if you like it</span></div>
+<div><b>Mobile-ready</b><span>Call, text and quote buttons built in</span></div>
+</div>
+</div></header>
+
+<section id="how"><div class="wrap">
+<h2 class="disp">How it works</h2>
+<p class="sub">No meetings, no forms to fill out, no tech skills needed.</p>
+<div class="steps">
+<div class="step"><h3>I build a sample</h3><p>I make a website for your business with your services, service area and contact info, then send you the link.</p></div>
+<div class="step"><h3>You tell me what to change</h3><p>Photos, prices, colors, wording, anything. Send me the changes by email and I'll make them.</p></div>
+<div class="step"><h3>It's yours</h3><p>Pay $250 once and the site is yours. Want your own .com address? I'll set it up for $10/month.</p></div>
+</div>
+</div></section>
+
+<section class="dark" id="pricing"><div class="wrap">
+<h2 class="disp">Simple pricing</h2>
+<p class="sub">One price for the website. An optional monthly plan if you want your own web address.</p>
+<div class="price">
+<div class="plan main"><div class="lbl">Website</div><div class="amt">$250</div><div class="per">one time</div>
+<ul><li>A complete website for your business</li><li>Works great on phones</li><li>Call, text and quote request buttons</li><li>Your services, area and contact info</li><li>Free changes for the first month</li></ul></div>
+<div class="plan"><div class="lbl">Your own address</div><div class="amt">$10</div><div class="per">per month, optional</div>
+<ul><li>Your own .com, like yourbusiness.com</li><li>Registered in your business's name</li><li>Updates whenever you need them</li><li>Cancel anytime, and you keep your address</li></ul></div>
+</div>
+</div></section>
+
+<section id="samples"><div class="wrap">
+<h2 class="disp">Sample sites</h2>
+<p class="sub">Demo websites I've built for local businesses to show what's possible. Tap one to see the full site.</p>
+<div class="gallery">
+<a class="shot" href="/bustamante-landscaper/" target="_blank" rel="noopener"><div class="frame"><iframe src="/bustamante-landscaper/" loading="lazy" tabindex="-1" title="Landscaping sample"></iframe></div><div class="meta"><b>Landscaping</b><span>Sunnyvale</span></div></a>
+<a class="shot" href="/lettys-house-cleaning/" target="_blank" rel="noopener"><div class="frame"><iframe src="/lettys-house-cleaning/" loading="lazy" tabindex="-1" title="House cleaning sample"></iframe></div><div class="meta"><b>House Cleaning</b><span>Santa Clara</span></div></a>
+<a class="shot" href="/brendan-mccarter-handyman/" target="_blank" rel="noopener"><div class="frame"><iframe src="/brendan-mccarter-handyman/" loading="lazy" tabindex="-1" title="Handyman sample"></iframe></div><div class="meta"><b>Handyman</b><span>Cupertino</span></div></a>
+<a class="shot" href="/serema-cleaning-company/" target="_blank" rel="noopener"><div class="frame"><iframe src="/serema-cleaning-company/" loading="lazy" tabindex="-1" title="Window cleaning sample"></iframe></div><div class="meta"><b>Window & Exterior Cleaning</b><span>San Jose</span></div></a>
+<a class="shot" href="/granite-guy-stone-tile/" target="_blank" rel="noopener"><div class="frame"><iframe src="/granite-guy-stone-tile/" loading="lazy" tabindex="-1" title="Stone and tile sample"></iframe></div><div class="meta"><b>Stone & Tile</b><span>San Jose</span></div></a>
+<a class="shot" href="/shift-auto-care/" target="_blank" rel="noopener"><div class="frame"><iframe src="/shift-auto-care/" loading="lazy" tabindex="-1" title="Mobile mechanic sample"></iframe></div><div class="meta"><b>Mobile Mechanic</b><span>San Jose</span></div></a>
+</div>
+<p class="note">These are samples built from public business listings to show what a site could look like. They aren't endorsements by these businesses.</p>
+</div></section>
+
+<section id="faq"><div class="wrap">
+<h2 class="disp">Questions</h2>
+<div class="faq">
+<details><summary>Do I have to pay anything up front?</summary><p>No. I build the sample first. You only pay if you like it and want to keep it.</p></details>
+<details><summary>Can I change things on my site?</summary><p>Yes. Send me what you want changed, like photos, prices, services or colors, and I'll update it. Changes are free for the first month.</p></details>
+<details><summary>What if I don't want it?</summary><p>No problem. Just tell me and I'll take the sample down.</p></details>
+<details><summary>What's the $10/month for?</summary><p>It's optional. It covers your own web address (like yourbusiness.com), registered in your business's name, plus updates whenever you need them. Without it, your site still works on its current link.</p></details>
+<details><summary>How do I pay?</summary><p>Email me and I'll send you a simple invoice with payment options.</p></details>
+</div>
+</div></section>
+
+<section class="contact"><div class="wrap">
+<h2 class="disp">Want a website for your business?</h2>
+<p class="sub">Email me your business name and I'll build you a free sample.</p>
+<a class="btn" href="mailto:demirkaganilhan@gmail.com?subject=Website%20for%20my%20business">demirkaganilhan@gmail.com</a>
+</div></section>
+
+<footer><div class="wrap">Demir Sites · Websites for Bay Area small businesses · demirkaganilhan@gmail.com</div></footer>
+</body>
+</html>
