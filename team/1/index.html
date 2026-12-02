@@ -132,15 +132,20 @@ a{color:var(--blue)}
 <li><b>About 25 calls a day</b> max. Sending lots of texts from one phone at once can get your number flagged as spam.</li>
 <li><b>Only text a number once.</b> If you get an "Invalid Number" text back, it was a landline; call instead.</li>
 <li><b>Be polite every time</b>, even if they're rude. You're representing Demir.</li>
-<li>Cards marked <b>SPANISH</b> are likely Spanish-speaking owners. Their text message is already in Spanish. See section 8 for the call.</li>
+<li>Cards marked <b>SPANISH</b> may have Spanish-speaking owners. Treat them like every other card: <b>start in English</b> and text in English. Only switch to Spanish if they answer you in Spanish (section 8).</li>
 </ul>
 </details>
 
-<details><summary>8. Spanish call script (for cards marked SPANISH)</summary>
-<p>If you don't speak Spanish, try English first: "Hi, do you speak English?" If not, read this:</p>
+<details><summary>8. Cards marked SPANISH</summary>
+<p class="tag">Always start in English</p>
+<p>Use the normal English script from section 4, word for word:</p>
+<div class="say">"Hi! Is the owner there by any chance?" … "Hi, my name is [your name]. I work with Demir, a local student who builds websites. We noticed [business name] doesn't have a website, so we already built a sample one for you, with your menu, reviews, a map and a call button. Can I text you the link so you can take a look? What's a good cell number?"</div>
+<p>If the call goes fine in English, finish it in English and text them with the normal blue <b>Text</b> button. The message is in English by default.</p>
+<p class="tag">Only if they start speaking Spanish</p>
+<p>If they answer in Spanish or say they don't speak English, switch to this (read it slowly, it's fine if your accent isn't perfect):</p>
 <div class="say">"¡Hola! ¿Está el dueño o la dueña? Me llamo [tu nombre]. Trabajo con Demir, un estudiante que hace páginas web. Les hicimos un ejemplo de página web gratis. ¿Le puedo mandar el enlace por mensaje? ¿Cuál es su número de celular?"</div>
 <p>(Hi! Is the owner there? My name is ___. I work with Demir, a student who makes websites. We made you a free sample website. Can I text you the link? What's your cell number?)</p>
-<p>If you get lost, say <i>"Le mando un mensaje, gracias"</i> (I'll send you a message, thanks), then just tap the blue <b>Text</b> button; the message is already in Spanish.</p>
+<p>If you get lost, say <i>"Le mando un mensaje, gracias"</i> (I'll send you a message, thanks), then tap <b>Español</b> on their card. That switches the text message to Spanish. Then tap <b>Text</b> as usual.</p>
 </details>
 
 <details><summary>9. When you're done for the day</summary>
@@ -167,7 +172,7 @@ try{S=JSON.parse(localStorage.getItem(KEY)||'{}')||{};name=localStorage.getItem(
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S));localStorage.setItem(NK,name)}catch(e){}};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const tel=p=>'+1'+p.replace(/\D/g,'');
-const msg=r=>T[r[5]](name||'[your name]',r[3],'https://demirsites.github.io/'+r[4]+'/',r[6]);
+const msg=r=>T[r[5]===2&&!get(r[0]).es?0:r[5]](name||'[your name]',r[3],'https://demirsites.github.io/'+r[4]+'/',r[6]);
 const get=n=>S[n]||{s:'todo',t:''};
 let filter='todo',q='';
 const list=document.getElementById('list'),nameIn=document.getElementById('hname');
@@ -191,7 +196,7 @@ function render(){
     return '<article class="card" data-n="'+r[0]+'" data-s="'+g.s+'"><div class="top"><div class="t"><span>'+r[0]+'.</span>'+esc(r[1].replace(' – Spanish',''))+'</div><div class="ph">'+esc(r[2]||r[7]||'')+'</div></div>'+
     (r[5]===2?'<div class="es">SPANISH</div>':'')+(r[7]?'<div class="es" style="color:var(--blue)">HAS EMAIL'+(r[0]>149?' · NUMBER IS LIKELY A CELL':'')+'</div>':'')+
     '<div class="msg" title="Tap to show the whole message"><span>'+esc(m)+'</span></div>'+
-    '<div class="row">'+(r[2]?'<a class="b call" href="tel:'+tel(r[2])+'">Call</a><a class="b txt" href="'+esc('sms:'+tel(r[2])+'&body='+encodeURIComponent(m))+'">Text</a>':'')+(r[7]?'<a class="b em" href="'+esc('mailto:'+r[7]+'?subject='+encodeURIComponent('A free sample website for '+r[3])+'&body='+encodeURIComponent(m))+'">Email</a>':'')+'<button class="b cp" type="button">Copy</button>'+
+    '<div class="row">'+(r[2]?'<a class="b call" href="tel:'+tel(r[2])+'">Call</a><a class="b txt" href="'+esc('sms:'+tel(r[2])+'&body='+encodeURIComponent(m))+'">Text</a>':'')+(r[7]?'<a class="b em" href="'+esc('mailto:'+r[7]+'?subject='+encodeURIComponent('A free sample website for '+r[3])+'&body='+encodeURIComponent(m))+'">Email</a>':'')+'<button class="b cp" type="button">Copy</button>'+(r[5]===2?'<button class="b cp lang" type="button">'+(g.es?'English':'Español')+'</button>':'')+
     '<select aria-label="Status">'+Object.entries(ST).map(([k,v])=>'<option value="'+k+'"'+(k===g.s?' selected':'')+'>'+v+'</option>').join('')+'</select></div>'+
     '<div class="note"><input type="text" placeholder="Note: owner name, best time, what they said" value="'+esc(g.t)+'" aria-label="Note"></div></article>'}).join('');
 }
@@ -200,6 +205,7 @@ list.addEventListener('click',e=>{
   const r=C.find(x=>x[0]===+card.dataset.n);
   const mg=e.target.closest('.msg');
   if(mg&&!e.target.closest('a'))mg.classList.toggle('open');
+  if(e.target.classList.contains('lang')){const g=get(r[0]);g.es=!g.es;S[r[0]]=g;save();render();return}
   if(e.target.classList.contains('cp')){
     if(!name){alert('Type your first name at the top first, so it goes into the message.');nameIn.focus();return}
     const b=e.target;navigator.clipboard.writeText(msg(r)).then(()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1500)}).catch(()=>{card.querySelector('.msg').classList.add('open')});
