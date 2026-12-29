@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Demir Sites · Websites That Bring Local Businesses More Customers</title>
-<meta name="description" content="Fast, mobile-first websites for Bay Area small businesses. See your site before you pay. $200 one time, built by Demir, a local student.">
+<meta name="description" content="Fast, mobile-first websites for Bay Area small businesses. See your site before you pay. From $200 one time, built by Demir, a local student.">
 <link rel="canonical" href="https://demirsites.github.io/">
 <meta name="theme-color" content="#f6f4ef">
 <meta property="og:type" content="website">
@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" media="print" onload="this.media='all'">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Demir Sites","url":"https://demirsites.github.io/","email":"demirkaganilhan@gmail.com","description":"Websites for Bay Area small businesses.","areaServed":"San Francisco Bay Area","priceRange":"$200"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Demir Sites","url":"https://demirsites.github.io/","email":"demirkaganilhan@gmail.com","description":"Websites for Bay Area small businesses.","areaServed":"San Francisco Bay Area","priceRange":"$200-$650"}</script>
 <style>
 :root{
   --bg:#f6f4ef;--paper:#fffdf9;--ink:#141a18;--muted:#5c6460;--line:rgba(20,26,24,.1);
@@ -154,6 +154,48 @@ nav .btn{min-height:44px;padding:0 20px;font-size:14.5px}
 .plan:not(.main) li svg{color:var(--gold)}
 .plan .btn{width:100%}
 
+/* templates */
+.new{display:inline-block;background:var(--gold);color:var(--gold-ink);font-family:'DM Sans',sans-serif;font-weight:700;font-size:13px;letter-spacing:0;padding:4px 10px;border-radius:999px;vertical-align:middle;margin-left:10px}
+.tpls{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.tpl{display:flex;flex-direction:column;text-decoration:none;border-radius:var(--r);overflow:hidden;background:var(--paper);border:1px solid var(--line);transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.tpl:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.tpl .frame{height:340px}
+.tpl .pages{display:flex;flex-wrap:wrap;gap:6px;padding:0 18px 18px;margin-top:-4px;list-style:none}
+.tpl .pages li{font-size:12.5px;font-weight:700;padding:5px 10px;border-radius:999px;background:var(--mint);color:var(--green2)}
+.tpl .pages li.x{background:rgba(242,184,75,.22);color:var(--gold-ink)}
+/* add-ons */
+.addons-sec{background:var(--paper);border-block:1px solid var(--line)}
+.addons{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
+.addon{background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:26px;display:flex;flex-direction:column;gap:8px}
+.addon h3{font-size:1.12rem}
+.addon p{color:var(--muted);font-size:15px;flex:1}
+.addon .pr{font-family:'Fraunces',serif;font-weight:600;font-size:1.55rem;letter-spacing:-.02em;color:var(--green)}
+.addon .pr small{font-family:'DM Sans',sans-serif;font-size:14px;font-weight:500;color:var(--muted);letter-spacing:0}
+.addon.ai{grid-column:span 2;grid-row:span 2;background:var(--green);color:#fff;border:0;display:grid;grid-template-columns:1fr .95fr;gap:26px;align-items:center;padding:34px;position:relative;overflow:hidden}
+.addon.ai:before{content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;background:radial-gradient(closest-side,rgba(242,184,75,.3),transparent)}
+.addon.ai > *{position:relative}
+.addon.ai h3{font-family:'Fraunces',serif;font-size:clamp(1.7rem,3vw,2.3rem);line-height:1.08;letter-spacing:-.02em}
+.addon.ai p{color:rgba(255,255,255,.78);flex:none}
+.addon.ai .pr{color:var(--gold)}
+.addon.ai .pr small{color:rgba(255,255,255,.7)}
+.addon.ai .btn{align-self:flex-start;margin-top:8px}
+.chatmock{background:#f6f5f2;border-radius:22px;padding:16px;display:flex;flex-direction:column;gap:9px;color:#1b1b1b;font-size:14.5px;line-height:1.45;box-shadow:0 30px 60px -20px rgba(0,0,0,.5)}
+.chatmock .hd{display:flex;align-items:center;gap:8px;font-weight:700;font-size:13.5px;padding-bottom:6px;border-bottom:1px solid rgba(0,0,0,.08)}
+.chatmock .hd i{width:8px;height:8px;border-radius:50%;background:#3ddc84}
+.chatmock .m{max-width:88%;padding:9px 12px;border-radius:16px;background:#fff;border-bottom-left-radius:5px}
+.chatmock .m.me{align-self:flex-end;background:var(--green2);color:#fff;border-radius:16px;border-bottom-right-radius:5px}
+.chatmock .tm{font-size:11.5px;color:#888;text-align:center}
+.plans.three{grid-template-columns:repeat(3,1fr)}
+.plans.three .plan{padding:34px 30px;display:flex;flex-direction:column}
+.plans.three .plan ul{flex:1}
+.plans.three .amt{font-size:3.4rem}
+.plan .pop{position:absolute;top:-13px;right:24px;background:var(--gold);color:var(--gold-ink);font-size:12.5px;font-weight:700;padding:5px 12px;border-radius:999px}
+.plan.main{position:relative}
+.domain-note{position:relative;margin-top:22px;color:rgba(255,255,255,.78);font-size:15px}
+.domain-note b{color:var(--gold)}
+@media (max-width:980px){.tpls,.addons,.plans.three{grid-template-columns:1fr 1fr}.addon.ai{grid-column:1/-1;grid-row:auto}}
+@media (max-width:720px){.tpls,.addons,.plans.three{grid-template-columns:1fr}.addon.ai{grid-template-columns:1fr;padding:26px}}
+
 /* about + faq */
 .about{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
 .quote{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:36px;position:relative}
@@ -224,6 +266,8 @@ footer .legal{display:flex;justify-content:flex-start;flex-wrap:wrap;gap:6px 18p
     <a class="logo" href="#top"><span class="mark" aria-hidden="true">D</span>Demir Sites</a>
     <ul class="navlinks">
       <li><a href="#work">Work</a></li>
+      <li><a href="#templates">Templates</a></li>
+      <li><a href="#addons">Add-ons</a></li>
       <li><a href="#process">How it works</a></li>
       <li><a href="#pricing">Pricing</a></li>
       <li><a href="#faq">FAQ</a></li>
@@ -246,7 +290,7 @@ footer .legal{display:flex;justify-content:flex-start;flex-wrap:wrap;gap:6px 18p
         </div>
         <ul class="assure">
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Nothing to pay up front</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>$200 one time</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>From $200 one time</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free changes for a month</li>
         </ul>
       </div>
@@ -264,7 +308,7 @@ footer .legal{display:flex;justify-content:flex-start;flex-wrap:wrap;gap:6px 18p
   <section class="stats" aria-label="At a glance">
     <div class="wrap">
       <div class="stat"><b>189</b><span>Sample sites built</span></div>
-      <div class="stat"><b>$200</b><span>One-time price</span></div>
+      <div class="stat"><b>$200</b><span>Starting price</span></div>
       <div class="stat"><b>375px</b><span>Tested on phones</span></div>
       <div class="stat"><b>$0</b><span>Up front</span></div>
     </div>
@@ -316,6 +360,53 @@ footer .legal{display:flex;justify-content:flex-start;flex-wrap:wrap;gap:6px 18p
     </div>
   </section>
 
+  <section id="templates" aria-labelledby="tpl-h">
+    <div class="wrap">
+      <span class="eyebrow">Multi-page templates</span>
+      <h2 id="tpl-h" class="disp rv">Full websites, not just one page.<span class="new">New</span></h2>
+      <p class="lede rv">Each template is a complete site with its own pages for the menu or services, prices, reviews and contact. Every one includes a working demo of the AI chat assistant. Tap one and click around.</p>
+      <div class="tpls">
+        <a class="tpl rv" href="/templates/casa-lumbre/" target="_blank" rel="noopener"><div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><iframe src="/templates/casa-lumbre/" title="Restaurant template preview" loading="lazy" tabindex="-1"></iframe></div><div class="meta"><div><b>Restaurant</b><span>Casa Lumbre Taqueria · 5 pages</span></div><span class="go" aria-hidden="true">→</span></div><ul class="pages"><li>Menu</li><li>Catering</li><li>Our story</li><li>Visit</li><li class="x">Pickup ordering</li><li class="x">English / Spanish</li></ul></a>
+        <a class="tpl rv" href="/templates/ridgeline/" target="_blank" rel="noopener"><div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><iframe src="/templates/ridgeline/" title="Home services template preview" loading="lazy" tabindex="-1"></iframe></div><div class="meta"><div><b>Home services</b><span>Ridgeline Landscaping · 5 pages</span></div><span class="go" aria-hidden="true">→</span></div><ul class="pages"><li>Services</li><li>Our work</li><li>Reviews</li><li>Free quote</li><li class="x">Instant estimate</li><li class="x">Before and after</li></ul></a>
+        <a class="tpl rv" href="/templates/stitch-sole/" target="_blank" rel="noopener"><div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><iframe src="/templates/stitch-sole/" title="Shop and repair template preview" loading="lazy" tabindex="-1"></iframe></div><div class="meta"><div><b>Shops &amp; repair</b><span>Stitch &amp; Sole Repair · 4 pages</span></div><span class="go" aria-hidden="true">→</span></div><ul class="pages"><li>Prices</li><li>How it works</li><li>Visit</li><li class="x">Price search</li><li class="x">Ready-text updates</li></ul></a>
+      </div>
+      <p class="note">These templates use sample businesses, prices and reviews. Your site uses your real details and only your real reviews.</p>
+    </div>
+  </section>
+
+  <section id="addons" class="addons-sec" aria-labelledby="add-h">
+    <div class="wrap">
+      <span class="eyebrow">Add-ons</span>
+      <h2 id="add-h" class="disp rv">Add what your business needs.</h2>
+      <p class="lede rv">Start with the website, then add extras any time. Every add-on is set up for you.</p>
+      <div class="addons">
+        <div class="addon ai rv">
+          <div>
+            <span class="pr">$150 <small>setup + $25/month</small></span>
+            <h3>An AI assistant that answers customers at 10 PM.</h3>
+            <p>It answers questions about your menu or services, prices, hours and area, day and night, in English or Spanish. When it can't answer, it tells customers how to reach you. It only uses facts you approve.</p>
+            <a class="btn btn-gold" href="/templates/casa-lumbre/" target="_blank" rel="noopener">Try the demo</a>
+          </div>
+          <div class="chatmock" aria-hidden="true">
+            <div class="hd"><i></i>Casa Lumbre assistant</div>
+            <div class="tm">Tonight, 10:14 PM</div>
+            <div class="m me">Do you do catering for 30 people?</div>
+            <div class="m">Yes! Our taco bar starts at $14 a person for 20 or more guests. Send your date on the catering page and we reply within a day.</div>
+            <div class="m me">Any vegetarian options?</div>
+            <div class="m">Yes: nopal tacos, the bean and cheese burrito and the veggie bowl.</div>
+          </div>
+        </div>
+        <div class="addon rv"><span class="pr">$100 <small>setup</small></span><h3>Pickup ordering</h3><p>An Order button that sends orders to your own register system. Delivery apps take 15 to 30% of each order.</p></div>
+        <div class="addon rv"><span class="pr">$50</span><h3>Online booking</h3><p>A Book button tied to a free calendar, so customers pick a time without calling.</p></div>
+        <div class="addon rv"><span class="pr">$50</span><h3>Google profile tune-up</h3><p>Your hours, photos, services and website fixed on Google, where most customers find you first.</p></div>
+        <div class="addon rv"><span class="pr">$40</span><h3>Reviews booster</h3><p>A reviews wall plus a printable QR card that sends happy customers to leave a Google review.</p></div>
+        <div class="addon rv"><span class="pr">$75</span><h3>Spanish version</h3><p>Your whole site in Spanish, with a one-tap switch.</p></div>
+        <div class="addon rv"><span class="pr">$40 <small>each</small></span><h3>Extra pages</h3><p>A page for catering, one service, an event or a second location.</p></div>
+        <div class="addon rv"><span class="pr">$40</span><h3>Quote or catering form</h3><p>A short form that sends you the job details and the customer's number.</p></div>
+      </div>
+    </div>
+  </section>
+
   <section id="process" aria-labelledby="proc-h">
     <div class="wrap">
       <span class="eyebrow">How it works</span>
@@ -323,7 +414,7 @@ footer .legal{display:flex;justify-content:flex-start;flex-wrap:wrap;gap:6px 18p
       <div class="steps">
         <div class="step rv"><div class="n">01</div><h3>I build your sample</h3><p>I make a full website for your business with your services, area and contact info, then send you the link.</p></div>
         <div class="step rv"><div class="n">02</div><h3>You tell me what to change</h3><p>Photos, prices, colors, wording. Email me anything you want different and I'll update it.</p></div>
-        <div class="step rv"><div class="n">03</div><h3>It goes live as yours</h3><p>Pay $200 once and the site is yours. Want your own .com? I'll set it up for $10 a month.</p></div>
+        <div class="step rv"><div class="n">03</div><h3>It goes live as yours</h3><p>Pay once, from $200, and the site is yours. Add extras like an AI chat assistant whenever you want.</p></div>
       </div>
     </div>
   </section>
@@ -332,34 +423,49 @@ footer .legal{display:flex;justify-content:flex-start;flex-wrap:wrap;gap:6px 18p
     <div class="wrap">
       <span class="eyebrow">Pricing</span>
       <h2 id="price-h" class="disp">Simple, honest pricing.</h2>
-      <p class="lede">One price for the website. An optional monthly plan if you want your own web address.</p>
-      <div class="plans">
-        <div class="plan main">
-          <span class="tag">Website</span>
+      <p class="lede">Pick the website that fits. Add your own web address for $10 a month on any plan.</p>
+      <div class="plans three">
+        <div class="plan">
+          <span class="tag">Starter</span>
           <div class="amt">$200<small>one time</small></div>
-          <p style="color:var(--muted)">A complete website for your business, ready to share.</p>
+          <p style="color:rgba(255,255,255,.75)">A one-page site that has everything customers look for.</p>
           <ul>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Designed for phones first, great on computers too</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Call, text and quote buttons</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Designed for phones first</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Call, text and directions buttons</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Menu or services, map, hours and reviews</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Set up so Google can find you</li>
+          </ul>
+          <a class="btn btn-gold" href="mailto:demirkaganilhan@gmail.com?subject=Starter%20website">Get a free sample</a>
+        </div>
+        <div class="plan main">
+          <span class="pop">Most popular</span>
+          <span class="tag">Business</span>
+          <div class="amt">$400<small>one time</small></div>
+          <p style="color:var(--muted)">A full multi-page website, like the templates above.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Up to 6 pages</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Prices shown up front</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Quote or booking form</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Reviews wall</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Google profile tune-up</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free changes for the first month</li>
           </ul>
-          <a class="btn btn-dark" href="mailto:demirkaganilhan@gmail.com?subject=Website%20for%20my%20business">Get a free sample</a>
+          <a class="btn btn-dark" href="mailto:demirkaganilhan@gmail.com?subject=Business%20website">Get a free sample</a>
         </div>
         <div class="plan">
-          <span class="tag">Optional add-on</span>
-          <div class="amt">$10<small>per month</small></div>
-          <p style="color:rgba(255,255,255,.75)">Your own web address, like yourbusiness.com.</p>
+          <span class="tag">Pro</span>
+          <div class="amt">$650<small>+ $25/mo</small></div>
+          <p style="color:rgba(255,255,255,.75)">Everything in Business, plus the extras that bring in orders.</p>
           <ul>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Your own .com address</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Registered in your business's name</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Updates whenever you need them</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Cancel anytime, and you keep your address</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>AI chat assistant, day and night</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Pickup ordering or online booking</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Spanish version</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Everything in Business</li>
           </ul>
-          <a class="btn btn-gold" href="mailto:demirkaganilhan@gmail.com?subject=Own%20web%20address">Ask about it</a>
+          <a class="btn btn-gold" href="mailto:demirkaganilhan@gmail.com?subject=Pro%20website">Ask about Pro</a>
         </div>
       </div>
+      <p class="domain-note">Want your own web address, like yourbusiness.com? Add it to any plan for <b>$10 a month</b>, with updates whenever you need them.</p>
     </div>
   </section>
 
@@ -381,6 +487,8 @@ footer .legal{display:flex;justify-content:flex-start;flex-wrap:wrap;gap:6px 18p
           <details><summary>What if I don't want it?</summary><p>No problem. Just tell me and I'll take the sample down.</p></details>
           <details><summary>What's the $10 a month for?</summary><p>It's optional. It covers your own web address (like yourbusiness.com), registered in your business's name, plus updates whenever you need them. Without it, your site still works on its current link.</p></details>
           <details><summary>Can you add my own photos and reviews?</summary><p>Yes. Send me photos of your work, your food or your shop, and I'll add them. Reviews are only ever real ones from your customers.</p></details>
+          <details><summary>What's the AI chat assistant?</summary><p>A chat bubble on your site that answers common questions, like hours, prices and what you offer, any time of day. It only answers from details you approve, says it's an automated assistant, and points customers to you for anything else. It's $150 to set up and $25 a month.</p></details>
+          <details><summary>Which plan should I pick?</summary><p>Most businesses pick Business: a full website with your own pages for services or the menu. Start with Starter if you just need to be found online, and pick Pro if you want online orders or bookings and the chat assistant.</p></details>
           <details><summary>How do I pay?</summary><p>Email me and I'll send you a simple invoice with payment options.</p></details>
         </div>
       </div>
