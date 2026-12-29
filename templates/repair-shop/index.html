@@ -34,15 +34,15 @@
   </div>
 </header>
 <main>
-<section class="hero">
+<section class="hero" data-glow>
   <div class="wrap">
     <div>
-      <h1>Good shoes deserve a <em>second life.</em></h1>
+      <h1 data-split>Good shoes deserve a <em>second life.</em></h1>
       <p class="lead">Shoe and boot repair, alterations and leather work, done by hand in the shop. Every price is on the site, and we text you when it's ready.</p>
       <form class="check" action="prices.html" method="get" role="search"><label class="sr" for="hq">What needs fixing?</label><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="hq" name="q" placeholder="Try “heel”, “hem” or “zipper”"><button class="btn btn-sm btn-brass" type="submit">See price</button></form>
       <div class="ctas"><a class="btn btn-brass" href="prices.html">All prices</a><a class="btn btn-ghost" href="sms:+15105550163">Text a photo</a></div>
     </div>
-    <div class="boot"><svg viewBox="0 0 400 360" aria-hidden="true">
+    <div class="boot" data-parallax="0.1"><svg viewBox="0 0 400 360" aria-hidden="true">
   <ellipse cx="236" cy="334" rx="150" ry="14" fill="rgba(0,0,0,.25)"/>
   <path d="M118 36H232l4 154c14 24 64 32 94 46 22 10 28 26 26 44H118z" fill="#b5764a"/>
   <path d="M118 36H232l2 60H118z" fill="#a1653d"/>
@@ -117,5 +117,8 @@
 <script src="data.js"></script>
 <script src="../_kit/site.js"></script>
 <script src="../_kit/agent.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="../_kit/motion.js"></script>
 </body>
 </html>

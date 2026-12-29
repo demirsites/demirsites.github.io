@@ -24,7 +24,7 @@ section{padding:clamp(70px,10vw,120px) 0}
 @media(max-width:900px){.nav ul{background:var(--ox)}}
 
 /* hero */
-.hero{background:var(--ox);color:#fff;overflow:hidden;position:relative;padding:clamp(50px,7vw,90px) 0}
+.hero{--glow:rgba(212,162,76,.22);background:var(--ox);color:#fff;overflow:hidden;position:relative;padding:clamp(50px,7vw,90px) 0}
 .hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.025) 0 2px,transparent 2px 14px)}
 .hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
 .hero h1{font-size:clamp(3rem,7.6vw,6.2rem);margin-bottom:20px}

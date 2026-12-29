@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#12372a">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2312372a'/%3E%3Cpath d='M10 46l16-22 10 14 6-8 12 16z' fill='%23c8f169'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700;800&family=Instrument+Sans:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="../_kit/base.css">
 <link rel="stylesheet" href="../_kit/agent.css">
 <link rel="stylesheet" href="style.css">
@@ -35,16 +35,16 @@
   </div>
 </header>
 <main>
-<section class="hero">
+<section class="hero" data-glow>
   <div class="wrap">
     <div>
       <span class="open-badge" data-open-badge></span>
-      <h1>A yard you're <span>proud of</span>, without lifting a finger.</h1>
+      <h1 data-split>A yard you're <span>proud of</span>, without lifting a finger.</h1>
       <p class="lead">Weekly lawn care, cleanups and drought-tolerant makeovers in your area. Licensed, insured and on time.</p>
       <div class="ctas"><a class="btn btn-lime" href="quote.html">Get my free estimate</a><a class="btn btn-ghost" href="work.html">See before and after</a></div>
       <ul class="trust"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Licensed and insured</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Same crew every visit</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Text us anytime</li></ul>
     </div>
-    <div class="estcard rv" aria-label="Example estimate">
+    <div class="estcard rv" aria-label="Example estimate" data-parallax="-0.08">
       <h3>Your estimate in 30 seconds</h3>
       <p class="muted" style="margin:0">Weekly mowing · Medium yard</p>
       <div class="big">$55 – $75</div>
@@ -67,10 +67,10 @@
 </section>
 <section class="stats" style="padding:0">
   <div class="wrap">
-    <div><b>12 yrs</b><span>in business (sample)</span></div>
-    <div><b>4.9★</b><span>Google rating (sample)</span></div>
-    <div><b>2 days</b><span>to your free visit</span></div>
-    <div><b>6</b><span>cities served</span></div>
+    <div><b data-count="12" data-post=" yrs">12 yrs</b><span>in business (sample)</span></div>
+    <div><b data-count="4.9" data-post="★">4.9★</b><span>Google rating (sample)</span></div>
+    <div><b data-count="2" data-post=" days">2 days</b><span>to your free visit</span></div>
+    <div><b data-count="6">6</b><span>towns served</span></div>
   </div>
 </section>
 <section>
@@ -110,14 +110,14 @@
     <div class="radius rv d1" aria-hidden="true">
       <svg viewBox="0 0 400 400"><circle cx="200" cy="200" r="190" fill="#e6efd6"/><circle class="ring" cx="200" cy="200" r="150" fill="none" stroke="#2f6b4f" stroke-width="3"/>
         <circle cx="200" cy="200" r="120" fill="#c8f169" opacity=".55"/><circle cx="200" cy="200" r="14" fill="#12372a"/>
-        <g font-family="Inter,sans-serif" font-size="15" font-weight="700" fill="#12372a" text-anchor="middle">
+        <g font-family="Instrument Sans,sans-serif" font-size="15" font-weight="700" fill="#12372a" text-anchor="middle">
         <text x="200" y="232">Downtown</text><text x="110" y="140">Westside</text><text x="300" y="120">Eastside</text><text x="90" y="250">Hillside</text><text x="290" y="290">Southside</text><text x="200" y="80">Northside</text></g></svg>
     </div>
   </div>
 </section>
 <section style="padding-top:0">
   <div class="wrap">
-    <div class="score rv"><b>4.9</b><div><div class="st" style="color:#e3a008;font-size:22px;letter-spacing:3px">★★★★★</div><strong>Rated by 180+ neighbors on Google (sample)</strong></div><a class="btn btn-forest" style="margin-left:auto" href="reviews.html">Read reviews</a></div>
+    <div class="score rv"><b data-count="4.9">4.9</b><div><div class="st" style="color:#e3a008;font-size:22px;letter-spacing:3px">★★★★★</div><strong>Rated by 180+ neighbors on Google (sample)</strong></div><a class="btn btn-forest" style="margin-left:auto" href="reviews.html">Read reviews</a></div>
   </div>
 </section>
 
@@ -142,5 +142,8 @@
 <script src="data.js"></script>
 <script src="../_kit/site.js"></script>
 <script src="../_kit/agent.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="../_kit/motion.js"></script>
 </body>
 </html>
