@@ -1,0 +1,43 @@
+/* Demir Sites chat assistant (demo build). Colors come from each site via --ag-* variables. */
+.ag-btn{position:fixed;right:18px;bottom:18px;z-index:90;display:flex;align-items:center;gap:10px;border:0;cursor:pointer;
+  background:var(--ag-accent,#111);color:var(--ag-on,#fff);font:600 15px/1 var(--ag-font,system-ui,sans-serif);
+  padding:0 20px 0 16px;height:56px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(0,0,0,.45);transition:transform .25s cubic-bezier(.22,1,.36,1)}
+.ag-btn:hover{transform:translateY(-3px)}
+.ag-btn svg{width:22px;height:22px}
+.ag-btn .ag-dot{position:relative;width:10px;height:10px;border-radius:50%;background:#3ddc84}
+.ag-btn .ag-dot:after{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid #3ddc84;opacity:0;animation:agp 2s infinite}
+@keyframes agp{0%{transform:scale(.6);opacity:.9}100%{transform:scale(1.6);opacity:0}}
+.ag-btn[aria-expanded=true]{transform:scale(.9);opacity:0;pointer-events:none}
+.ag-panel{position:fixed;right:18px;bottom:18px;z-index:91;width:min(390px,calc(100vw - 24px));height:min(600px,calc(100dvh - 36px));
+  display:flex;flex-direction:column;background:#fff;color:#1b1b1b;border-radius:22px;overflow:hidden;
+  box-shadow:0 40px 90px -20px rgba(0,0,0,.5),0 0 0 1px rgba(0,0,0,.06);font:15px/1.5 var(--ag-font,system-ui,sans-serif);
+  transform-origin:bottom right;transform:scale(.85) translateY(20px);opacity:0;pointer-events:none;transition:all .3s cubic-bezier(.22,1,.36,1)}
+.ag-panel.open{transform:none;opacity:1;pointer-events:auto}
+.ag-head{display:flex;align-items:center;gap:12px;padding:16px 16px 14px;background:var(--ag-accent,#111);color:var(--ag-on,#fff)}
+.ag-av{width:40px;height:40px;border-radius:12px;background:rgba(255,255,255,.18);display:grid;place-items:center;font-weight:800;font-size:18px;flex:none}
+.ag-head b{display:block;font-size:15.5px}
+.ag-head small{display:flex;align-items:center;gap:6px;font-size:12.5px;opacity:.85}
+.ag-head small:before{content:"";width:7px;height:7px;border-radius:50%;background:#3ddc84}
+.ag-x{margin-left:auto;width:40px;height:40px;border:0;border-radius:12px;background:rgba(255,255,255,.14);color:inherit;cursor:pointer;font-size:22px;line-height:1}
+.ag-log{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px;background:#f6f5f2}
+.ag-m{max-width:85%;padding:10px 14px;border-radius:18px;white-space:pre-line;animation:agin .3s cubic-bezier(.22,1,.36,1)}
+@keyframes agin{from{opacity:0;transform:translateY(6px)}}
+.ag-m.bot{background:#fff;border-bottom-left-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.ag-m.me{align-self:flex-end;background:var(--ag-accent,#111);color:var(--ag-on,#fff);border-bottom-right-radius:6px}
+.ag-m a{color:inherit;font-weight:700}
+.ag-typing{display:flex;gap:4px;padding:14px}
+.ag-typing i{width:7px;height:7px;border-radius:50%;background:#bbb;animation:agt 1s infinite}
+.ag-typing i:nth-child(2){animation-delay:.15s}.ag-typing i:nth-child(3){animation-delay:.3s}
+@keyframes agt{0%,60%,100%{transform:none;opacity:.5}30%{transform:translateY(-4px);opacity:1}}
+.ag-chips{display:flex;gap:8px;overflow-x:auto;padding:10px 14px 0;background:#f6f5f2;scrollbar-width:none}
+.ag-chips button{flex:none;border:1px solid rgba(0,0,0,.12);background:#fff;border-radius:999px;padding:8px 13px;font:600 13.5px/1 inherit;font-family:inherit;cursor:pointer;color:#222}
+.ag-chips button:hover{border-color:var(--ag-accent,#111)}
+.ag-form{display:flex;gap:8px;padding:12px 14px 10px;background:#f6f5f2}
+.ag-form input{flex:1;min-width:0;height:46px;border-radius:14px;border:1px solid rgba(0,0,0,.14);padding:0 14px;font:16px inherit;font-family:inherit;background:#fff;color:#111}
+.ag-form input:focus{outline:2px solid var(--ag-accent,#111);outline-offset:1px}
+.ag-form button{width:46px;height:46px;border-radius:14px;border:0;background:var(--ag-accent,#111);color:var(--ag-on,#fff);cursor:pointer;display:grid;place-items:center}
+.ag-form button svg{width:20px;height:20px}
+.ag-note{font-size:11.5px;color:#777;text-align:center;padding:0 14px 10px;background:#f6f5f2}
+@media(max-width:600px){.ag-btn{bottom:84px;right:14px;height:52px}.ag-btn .ag-lbl{display:none}.ag-btn{padding:0 16px}
+  .ag-panel{right:8px;bottom:8px;width:calc(100vw - 16px);height:calc(100dvh - 16px)}}
+@media(prefers-reduced-motion:reduce){.ag-btn,.ag-panel,.ag-m{transition:none;animation:none}.ag-btn .ag-dot:after{animation:none}}
