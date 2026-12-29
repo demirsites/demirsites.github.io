@@ -1,10 +1,10 @@
-/* Business facts for Stitch & Sole Repair (sample). */
+/* Business facts for Shoe Repair & Tailoring (sample). */
 window.SITE = {
   tz: 'America/Los_Angeles',
   hours: { 1: [570, 1110], 2: [570, 1110], 3: [570, 1110], 4: [570, 1110], 5: [570, 1110], 6: [600, 960] }
 };
 window.AGENT = {
-  name: 'Stitch & Sole assistant', initial: 'S&S',
+  name: 'Repair shop assistant', initial: 'R',
   button: 'Ask about a repair',
   greeting: "Hi! Tell me what needs fixing, like heels, zippers or hemming, and I'll tell you the price and how long it takes.",
   chips: ['How much to resole boots?', 'Can you hem jeans today?', 'Zipper replacement price', 'When are you open?'],
@@ -27,7 +27,7 @@ window.AGENT = {
     { k: ['open', 'hours', 'close', 'saturday', 'sunday'],
       a: "We're open Monday to Friday 9:30 AM to 6:30 PM and Saturday 10 AM to 4 PM. Closed Sundays." },
     { k: ['where', 'address', 'parking', 'located'],
-      a: "We're at 456 Oak Avenue, with street parking out front. Directions are on the [Visit page](visit.html)." },
+      a: "There's street parking out front. Directions are on the [Visit page](visit.html)." },
     { k: ['polish', 'shine', 'clean', 'suede', 'stain'],
       a: 'A shoe shine is $12 and suede cleaning starts at $25.' },
     { k: ['hello', 'hi', 'hey'],

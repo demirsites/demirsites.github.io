@@ -1,4 +1,4 @@
-/* Business facts for Casa Lumbre (sample). The hours drive the open-now badge;
+/* Business facts for the sample taqueria. The hours drive the open-now badge;
    the chat assistant answers only from the facts below. */
 window.SITE = {
   tz: 'America/Los_Angeles',
@@ -6,7 +6,7 @@ window.SITE = {
   hours: { 0: [600, 1200], 1: [600, 1260], 2: [600, 1260], 3: [600, 1260], 4: [600, 1260], 5: [600, 1320], 6: [600, 1320] }
 };
 window.AGENT = {
-  name: 'Casa Lumbre assistant', initial: 'CL',
+  name: 'Taqueria assistant', initial: 'T',
   button: 'Ask us anything', button_es: 'Pregúntanos',
   greeting: 'Hi! I can help with the menu, hours, pickup orders and catering. What are you craving?',
   greeting_es: '¡Hola! Te ayudo con el menú, horario, pedidos para llevar y banquetes. ¿Qué se te antoja?',
@@ -37,8 +37,8 @@ window.AGENT = {
       a: 'Our taco bar starts at $14 a person for 20 or more guests, with two meats, rice, beans, salsas and handmade tortillas. Send the date and headcount on the [catering page](catering.html) and we reply within a day.',
       a_es: 'Nuestra taquiza empieza en $14 por persona para 20 o más, con dos carnes, arroz, frijoles, salsas y tortillas hechas a mano. Manda la fecha y el número de personas en [Banquetes](catering.html).' },
     { k: ['parking', 'park', 'where', 'address', 'located', 'location', 'estacionamiento', 'direccion', 'donde'],
-      a: "We're at 123 Main Street, with free parking behind the building. Directions are on the [Visit page](visit.html).",
-      a_es: 'Estamos en 123 Main Street, con estacionamiento gratis atrás del local. Las indicaciones están en [Visítanos](visit.html).' },
+      a: "Free parking is behind the building behind the building. Directions are on the [Visit page](visit.html).",
+      a_es: 'Hay estacionamiento gratis atrás del local. Las indicaciones están en [Visítanos](visit.html).' },
     { k: ['spicy', 'hot', 'mild', 'salsa', 'picante', 'pica'],
       a: 'The salsa bar has four salsas, from mild pico de gallo to our habanero salsa. Menu items with a chili are spicy as served.',
       a_es: 'La barra tiene cuatro salsas, desde pico de gallo suave hasta nuestra salsa de habanero. Los platillos con chile ya vienen picantes.' },
